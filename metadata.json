@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow Pro",
+  "description": "Dynamic Task Manager & Productivity Tracker with Kanban boards, calendar scheduling, Pomodoro focus timer, analytics, streaks, and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
